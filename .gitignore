@@ -3,3 +3,5 @@ log
 test
 install
 auto_car/.env
+
+.env.local

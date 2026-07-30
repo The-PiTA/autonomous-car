@@ -1,5 +1,9 @@
 ## Fix error
 
+### Demo video
+
+[demo](https://drive.google.com/file/d/1-q5pA7OVmIX1y_c74kXJPhL1Cjh6g2qB/view?usp=sharing)
+
 ### Fix zsh_history
 
 ```
